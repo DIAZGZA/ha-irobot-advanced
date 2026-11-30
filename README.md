@@ -57,7 +57,7 @@ Requires Home Assistant 2025.1 or newer.
 ### HACS
 
 1. HACS → Integrations → ⋮ → **Custom repositories**
-2. Add `https://github.com/sam3gp8/ha-irobot-advanced` as an **Integration**
+2. Add `https://github.com/DIAZGZA/ha-irobot-advanced` as an **Integration**
 3. Install, then restart Home Assistant
 
 ### Manual
