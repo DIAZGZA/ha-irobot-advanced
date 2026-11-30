@@ -1,7 +1,7 @@
 # iRobot Advanced for Home Assistant
 
 [![HACS: Custom](https://img.shields.io/badge/HACS-Custom-41BDF5.svg)](https://hacs.xyz)
-[![Validate](https://github.com/sam3gp8/ha-irobot-advanced/actions/workflows/validate.yml/badge.svg)](https://github.com/sam3gp8/ha-irobot-advanced/actions/workflows/validate.yml)
+[![Validate](https://github.com/DIAZGZA/ha-irobot-advanced/actions/workflows/validate.yml/badge.svg)](https://github.com/DIAZGZA/ha-irobot-advanced/actions/workflows/validate.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Buy Me A Coffee](https://img.shields.io/badge/Buy%20Me%20A%20Coffee-support-yellow.svg?logo=buymeacoffee)](https://www.buymeacoffee.com/sam3gp8)
 
