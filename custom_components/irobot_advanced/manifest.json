@@ -2,7 +2,7 @@
   "domain": "irobot_advanced",
   "name": "iRobot Advanced",
   "codeowners": [
-    "@sam3gp8"
+    "@DIAZGZA"
   ],
   "config_flow": true,
   "dependencies": [
@@ -21,10 +21,10 @@
       "hostname": "braava-*"
     }
   ],
-  "documentation": "https://github.com/sam3gp8/ha-irobot-advanced",
+  "documentation": "https://github.com/DIAZGZA/ha-irobot-advanced",
   "integration_type": "device",
   "iot_class": "local_push",
-  "issue_tracker": "https://github.com/sam3gp8/ha-irobot-advanced/issues",
+  "issue_tracker": "https://github.com/DIAZGZA/ha-irobot-advanced/issues",
   "requirements": [
     "paho-mqtt>=1.6.1",
     "Pillow>=10.0.0"
